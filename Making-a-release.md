@@ -4,7 +4,7 @@
 
 * Create a new release on GitHub: https://github.com/graphql-java/graphql-java/releases
 
-* Go to Travis and select `More Options / Trigger Build`
+* Go to Travis and select `More Options / Trigger Build` on master
 
 * Add the following version number to the "Custom Config" screen
 
@@ -13,5 +13,9 @@ env:
   - RELEASE_VERSION="n.0-rc1"
 ```
 
+* When you are happy, run it with the `-rc1` bit and do it for real
+
 * The above should cause the release to be synched to maven central automatically
+
+* Create a branch of master called `vN` which will be used for documentation and hot fixes
 
