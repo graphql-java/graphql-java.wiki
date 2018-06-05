@@ -1,14 +1,17 @@
-1. The maintainers agree to make a release and determine the next version.
+* The maintainers agree to make a release and determine the next version.
 
-2. Create a new release in github: https://github.com/graphql-java/graphql-java/releases
+* Update the version in the documentation .rst files.  Currently there are 2 places with version numbers.
 
-3. checkout locally the correct version (probably just the latest master)
+* Create a new release on GitHub: https://github.com/graphql-java/graphql-java/releases
 
-4. Build and deploy to bintray wit the correct version `./gradlew clean build bintrayUpload -DRELEASE_VERSION=<VERSION>`
+* Go to Travis and select `More Options / Trigger Build`
 
-5. Sync to maven central with via bintray (This may take several hours) (https://repo1.maven.org/maven2/com/graphql-java/graphql-java/)
+* Add the following version number to the "Custom Config" screen
 
-6. Update README to mention the latest release (make sure to change everything the current version is mentioned, not just the beginning.)
+```
+env:
+  - RELEASE_VERSION="n.0-rc1"
+```
 
-
+* The above should cause the release to be synched to maven central automatically
 
