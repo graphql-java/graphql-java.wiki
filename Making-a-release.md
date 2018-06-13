@@ -16,6 +16,7 @@ env:
 * When you are happy, run it with the `-rc1` bit and do it for real
 
 * The above should cause the release to be synched to maven central automatically
+(can be checked here: https://repo1.maven.org/maven2/com/graphql-java/graphql-java/)
 
 * Create a branch of master called `vN` which will be used for documentation and hot fixes
 
