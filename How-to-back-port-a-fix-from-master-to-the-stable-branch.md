@@ -11,10 +11,10 @@ Its too onerous to ask them to rebase of the stable N.x branch and hence we shou
 * Make a new branch with the standardized naming
   * `git checkout -b stable_fix_of_pr_NNNN`
 * Get the changes you want to back port
-  * git cherry-pick nnnnnnnnn
+  * `git cherry-pick nnnnnnnnn`
 * Double check the change is the correct one and build locally
 * Push these back 
-* `git push`
+  * `git push`
 * make the PR on GitHub and target the stable branch N.x (not master)
 * name the PR "stable fix of PR NNNN"
 * label it as "stablebackport"
