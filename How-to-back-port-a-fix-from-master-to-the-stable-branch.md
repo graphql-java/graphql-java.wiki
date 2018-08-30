@@ -17,6 +17,6 @@ Its too onerous to ask them to rebase of the stable N.x branch and hence we shou
   * `git push`
 * make the PR on GitHub and target the stable branch N.x (not master)
 * name the PR "stable fix of PR NNNN"
-* label it as "stablebackport"
+* label it as "stable fix"
 
 
