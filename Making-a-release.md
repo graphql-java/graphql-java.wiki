@@ -4,7 +4,7 @@
 
 * Create a new release on GitHub: https://github.com/graphql-java/graphql-java/releases
 
-* Go to Travis and select `More Options / Trigger Build` on master
+* Go to Travis and select `More Options / Trigger Build` on master or the stable branch you wanna release
 
 * Add the following version number to the "Custom Config" screen
 
