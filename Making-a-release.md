@@ -20,4 +20,10 @@ env:
 
 * Create a branch of master called `vN` which will be used for documentation and hot fixes
 
-* Update latestVersions and latestDocs global variables in the [graphql-java-page](https://github.com/graphql-java/graphql-java-page/blob/master/config.toml#L8-L9) repo.
+
+### Changes required for the public website (graphql-java.com)
+* Copy [documentation/master](https://github.com/graphql-java/graphql-java-page/tree/master/content/documentation/master) into a new directory containing the new version name (example: **documentation/v11**)
+
+* Update **latestVersions** and **latestDocs** global variables in the [graphql-java-page](https://github.com/graphql-java/graphql-java-page/blob/master/config.toml#L8-L9) repo.
+
+
