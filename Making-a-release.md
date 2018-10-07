@@ -20,3 +20,4 @@ env:
 
 * Create a branch of master called `vN` which will be used for documentation and hot fixes
 
+* Update latestVersions and latestDocs global variables in the [graphql-java-page](https://github.com/graphql-java/graphql-java-page/blob/master/config.toml#L8-L9) repo.
