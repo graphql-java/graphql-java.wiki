@@ -26,7 +26,9 @@ If it is the first time the bugfix branch is released make sure the travis build
 The condition in the build script must be changed to  
 ```sh
 [ "${TRAVIS_BRANCH}" = "???BRANCH_NAME???" ];
-``` to publish it to bintray.
+``` 
+
+to publish it to bintray.
 
 
 ### Changes required for the public website (graphql-java.com)
