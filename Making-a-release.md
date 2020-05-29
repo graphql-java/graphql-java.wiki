@@ -23,9 +23,12 @@ env:
 # Releasing from a branch
 
 If it is the first time the bugfix branch is released make sure the travis build script (`./travis-build.sh`) allows is.
-The condition in the build script must be changed to  `[ "${TRAVIS_BRANCH}" = "???BRANCH_NAME???" ];` to publish it to bintray.
+The condition in the build script must be changed to  
+```sh
+[ "${TRAVIS_BRANCH}" = "???BRANCH_NAME???" ];
+``` to publish it to bintray.
 
-;
+
 ### Changes required for the public website (graphql-java.com)
 * Copy [documentation/master](https://github.com/graphql-java/graphql-java-page/tree/master/content/documentation/master) into a new directory containing the new version name (example: **documentation/v11**)
 
