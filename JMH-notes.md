@@ -1,5 +1,6 @@
 Defaults:
 
+- Mode: Throughput 
 - 5 fork
 - 1 Thread
 - 5 warmup each 10 sec, no batching
